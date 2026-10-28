@@ -4,6 +4,11 @@ Every change to every standard in this repository, newest first. One line per
 file per change, in the form `- path X.Y.Z — what changed`. Superseded rules
 and artefacts are recorded here; they are never silently deleted.
 
+## 2026-10-28
+
+- policy/messaging-and-qualification.md 1.0.0 — new standard (topic: messaging): ownership wording — "organized, documented digital assets" replaces "in your name / you own" (owner decision after the phrase became a slogan and confused clients); client qualification = total marketing budget ≥ USD 2,000/month (management + media + content), platform floors stated as recommendations only; instruction block for WhatsApp Business AI / Meta AI replies. Applied to vadecom.net (67 pages) and the blog (112 posts) the same day.
+- README.md 1.0.2 — repository map updated with the messaging standard.
+
 ## 2026-10-19
 
 - brand/colors.md 2.1.1 — palette brought in line with vadecom.net (live since 2026-09-25, owner-approved 2026-09-26): closed set of eight. Yellow reinstated as `yellow-cta` (CTA buttons; accent on blue-base); `green-success` added as a functional colour (ticks, pricing, comparisons) with two tints for success components; three white overlays on blue-base added. Supersedes 2.0.0.

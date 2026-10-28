@@ -1,8 +1,8 @@
 ---
 title: VadeCom Standards — How this repository works
 topic: governance
-version: 1.0.1
-updated: 2026-10-19
+version: 1.0.2
+updated: 2026-10-28
 status: authoritative
 ---
 
@@ -58,6 +58,7 @@ by decision.
 | Path | Owns | Status |
 |------|------|--------|
 | [`brand/colors.md`](brand/colors.md) | **Colour** — the closed palette, per-colour rules, pairings, machine-readable block | authoritative 2.1.1 |
+| [`policy/messaging-and-qualification.md`](policy/messaging-and-qualification.md) | **Messaging** — ownership wording (organized, documented assets), client qualification (total marketing budget ≥ USD 2,000/month), instruction block for automated replies | authoritative 1.0.0 |
 | [`brand/logos/`](brand/logos/) | VadeCom logo files and their index | draft |
 | [`brand/almonaseb/`](brand/almonaseb/) | Almonaseb sub-brand assets (own palette and fonts) | draft |
 | [`brand/archive/`](brand/archive/) | Superseded artefacts, kept for the record | superseded |
@@ -65,8 +66,8 @@ by decision.
 | [`CHANGELOG.md`](CHANGELOG.md) | Every change to every standard, newest first | — |
 | [`scripts/check_standards.py`](scripts/check_standards.py) | The consistency check CI runs | — |
 
-Topics that do not yet have a file (typography, logo usage, layout, tone of
-voice, social templates) are **undecided**, not implicitly decided by existing
+Topics that do not yet have a file (typography, logo usage, layout, social
+templates) are **undecided**, not implicitly decided by existing
 work. Until a file with `status: authoritative` exists, the only binding rule
 for those topics is `brand/colors.md`.
 
@@ -102,6 +103,7 @@ standards are published here.
 
 ## Changelog
 
+- **1.0.2 — 2026-10-28** — Repository map: `policy/messaging-and-qualification.md` added as authoritative 1.0.0 (topic: messaging).
 - **1.0.1 — 2026-10-19** — Repository map: `brand/colors.md` is now
   authoritative 2.1.1.
 - **1.0.0 — 2026-09-21** — Repository governance established: the four
