@@ -6,6 +6,8 @@ and artefacts are recorded here; they are never silently deleted.
 
 ## 2026-12-19
 
+- brand/typography.md 1.0.0 — new standard (topic: typography), owner decision: headlines Almarai (Arabic) / Poppins (English), body Cairo, as on vadecom.net. `vadecom/Vadecom-os` typography aligned the same day.
+- README.md 1.0.4 — repository map: typography authoritative.
 - brand/logos/README.md 1.0.0 — logo standard published (topic: logo): official files only, no redraw/recolour/crop/effects, background = surface-white / surface-soft / blue-base, Light artwork on blue-base and Dark on white/soft, clear and sharp (no low-res exports), no logo on blog banners. This folder is the master; `vadecom/Vadecom-os` now keeps byte-identical copies and points here.
 - README.md 1.0.3 — repository map: logos authoritative 1.0.0; logo usage removed from the undecided list.
 - (cross-repo) `vadecom/Vadecom-os` aligned the same day to brand/colors.md 2.1.1: its old extended palette (`#004B93`, `#003D7A`, `#0D1B2A`, `#5A6A7A`, `#F5F7FB`, `#E4E8EF`) and "dark navy backgrounds" retired; its copy of the April 2026 PDF guide removed (archived here).
