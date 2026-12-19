@@ -1,20 +1,38 @@
 ---
 title: VadeCom logo files
 topic: logo
-version: 0.1.0
-updated: 2026-09-21
-status: draft
+version: 1.0.0
+updated: 2026-12-19
+status: authoritative
 ---
 
 # VadeCom logo files
 
-This file is an **index** of the logo assets in this folder. Logo usage rules
-(clear space, minimum size, which variant goes on which background, misuse) are
-**not yet decided** — this file is a draft until they are.
+This file is the **single authority for the VadeCom logo**: which files are
+official and how they may be used. Other repositories (for example
+`vadecom/Vadecom-os`) keep byte-identical copies and point here; if a copy
+differs, this folder wins. Colours used around the logo follow
+[`brand/colors.md`](../colors.md).
 
-One rule already binds every logo placement: the background behind a logo is a
-palette colour from [`brand/colors.md`](../colors.md) — `surface-white`,
-`surface-soft`, or `blue-base`.
+## Usage rules
+
+1. **Official files only.** Use only the files listed below. Never redraw,
+   recreate, trace, recolour, stretch, crop, rotate, outline, add shadows or
+   effects to, animate into a different form, or use the logo as a pattern.
+   Never sample colours from the logo (see `brand/colors.md` §1).
+2. **Background = palette surface.** The background behind a logo is
+   `surface-white`, `surface-soft` or `blue-base` — nothing else, never a
+   photo without a clean area, never navy.
+3. **Right variant for the background.** *Light* artwork (white wordmark) on
+   `blue-base`; *Dark* artwork (blue wordmark) on `surface-white` /
+   `surface-soft`. One-colour variants only where the medium allows one colour
+   (stamps, embossing, single-colour print).
+4. **Clear and sharp.** Keep clear space around the logo, place it on a clean
+   readable area, and keep it sharp and fully visible. Never use a low-resolution
+   export (for example the old 250×49 website-header PNG) when a listed file
+   exists.
+5. **Blog article banners carry no logo** (and no text): the blog itself
+   carries the brand.
 
 ## Files
 
@@ -42,12 +60,18 @@ white.
 
 ## Open decisions
 
-- Clear space and minimum size.
-- Which variant is mandatory on `blue-base` backgrounds.
+- Exact clear-space and minimum-size figures (rule 4 applies until set).
 - Whether an SVG master is published here.
 - Rename or remove the unnamed `.jpeg` export.
 
 ## Changelog
+
+- **1.0.0 — 2026-12-19** — Usage rules published (official files only, palette
+  backgrounds, variant per background, clear and sharp, no logo on blog
+  banners), taken from the rules already in use in `Vadecom-os`
+  (`design/vadecom-design-prompt-kit.md`) and on vadecom.net; this folder made
+  the master copy for every repository. Variant rule for `blue-base` decided
+  (Light artwork).
 
 - **0.1.0 — 2026-09-21** — Index created (file was empty). Usage rules
   pending.

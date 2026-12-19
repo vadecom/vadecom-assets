@@ -4,6 +4,12 @@ Every change to every standard in this repository, newest first. One line per
 file per change, in the form `- path X.Y.Z — what changed`. Superseded rules
 and artefacts are recorded here; they are never silently deleted.
 
+## 2026-12-19
+
+- brand/logos/README.md 1.0.0 — logo standard published (topic: logo): official files only, no redraw/recolour/crop/effects, background = surface-white / surface-soft / blue-base, Light artwork on blue-base and Dark on white/soft, clear and sharp (no low-res exports), no logo on blog banners. This folder is the master; `vadecom/Vadecom-os` now keeps byte-identical copies and points here.
+- README.md 1.0.3 — repository map: logos authoritative 1.0.0; logo usage removed from the undecided list.
+- (cross-repo) `vadecom/Vadecom-os` aligned the same day to brand/colors.md 2.1.1: its old extended palette (`#004B93`, `#003D7A`, `#0D1B2A`, `#5A6A7A`, `#F5F7FB`, `#E4E8EF`) and "dark navy backgrounds" retired; its copy of the April 2026 PDF guide removed (archived here).
+
 ## 2026-10-28
 
 - policy/messaging-and-qualification.md 1.0.0 — new standard (topic: messaging): ownership wording — "organized, documented digital assets" replaces "in your name / you own" (owner decision after the phrase became a slogan and confused clients); client qualification = total marketing budget ≥ USD 2,000/month (management + media + content), platform floors stated as recommendations only; instruction block for WhatsApp Business AI / Meta AI replies. Applied to vadecom.net (67 pages) and the blog (112 posts) the same day.
